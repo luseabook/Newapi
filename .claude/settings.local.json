@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git clone:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(powershell:*)",
+      "Bash(go vet:*)",
+      "Bash(go build:*)",
+      "Bash(ssh:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add origin https://gitee.com/taohuimao/new-api.git)",
+      "Bash(git add:*)"
+    ]
+  }
+}
